@@ -1,0 +1,5 @@
+*
+!*/
+!*.md
+draft_*.md
+!/.gitignore
